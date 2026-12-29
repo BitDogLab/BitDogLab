@@ -144,6 +144,8 @@ BitDogLab V7 integrates an RGB LED, a 5x5 WS2812B matrix, three buttons, analog 
 
 The V7 hardware was developed in **Altium Designer**. Source files, schematic, PCB layout, BOM, pick-and-place data, STEP model, and public Gerber files for fabrication are available in [`pcb-prototyping/BitDogLab V7/`](pcb-prototyping/BitDogLab%20V7/).
 
+Open the [V7 schematic in your browser](https://ecadforge.app/?url=https%3A%2F%2Fgithub.com%2FBitDogLab%2FBitDogLab%2Fblob%2Fmain%2Fpcb-prototyping%2FBitDogLab%20V7%2FBitDogLab%20V7.SchDoc&view=schematic) to see how buttons A, B, and C connect to the Pico module.
+
 <p align="center">
   <img src="pcb-prototyping/BitDogLab%20V7/bitdoglab-v7-pcb-top-view.png" alt="BitDogLab V7 PCB top view" width="40%">
   <img src="pcb-prototyping/BitDogLab%20V7/bitdoglab-v7-pcb-bottom-view.png" alt="BitDogLab V7 PCB bottom view" width="40%">
